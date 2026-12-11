@@ -1,0 +1,20 @@
+{
+  "name": "radius_ai_agent_sdk_wallet_web3",
+  "package": "radius-ai-agent-sdk-wallet-web3",
+  "version": "1.0.0",
+  "title": "مكتبة radius_ai_agent_sdk_wallet_web3 للغة APL",
+  "description": "مكتبة radius_wallets للغة APL. كلمات عربية للغة APL تلف حزمة radius_wallets.",
+  "entry": "radius_ai_agent_sdk_wallet_web3_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "radius-ai-agent-sdk-wallet-web3"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "radius_ai_agent_sdk_wallet_web3"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-radius_ai_agent_sdk_wallet_web3"
+}
